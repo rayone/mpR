@@ -1,0 +1,15 @@
+Sources/Core/Contracts.swift
+Sources/Core/MetricFilter.swift
+Sources/Core/Measures.swift
+Sources/Core/NDJSONProcess.swift
+Sources/Core/BundledRuntime.swift
+Sources/Core/PathGate.swift
+Sources/Library/Asset.swift
+Sources/Library/Library.swift
+Sources/Analysis/AnalysisResult.swift
+Sources/Storage/*.swift
+Sources/Library/Indexer.swift
+Sources/Analysis/AnalysisWorker.swift
+Sources/Planner/TrackBuilder.swift
+Sources/Planner/Genre.swift
+Sources/Core/SoundEmbedding.swift

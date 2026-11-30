@@ -1,0 +1,4 @@
+# Installed with --no-deps after requirements.txt: all runtime dependencies are pinned there.
+# Spark-MLX-LLM's pyproject.toml caps mlx-lm<0.32 and lists the optional local Metal extension
+# spark-mlx-ext==0.2.0 (not on PyPI); planR runs on mlx-lm==0.32.2 with w8_qmv_backend="native".
+spark-mlx-llm @ git+https://github.com/XHToken/Spark-MLX-LLM.git@92c6f154b752d588ad2837c742fe823aa45236c3

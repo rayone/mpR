@@ -1,0 +1,7 @@
+Sources/Core/*.swift
+Sources/Planner/*.swift
+Sources/Storage/*.swift
+Sources/Library/Asset.swift
+Sources/Library/Library.swift
+Sources/Library/Indexer.swift
+Sources/Analysis/*.swift

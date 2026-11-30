@@ -1,0 +1,14 @@
+Sources/Core/*.swift
+Sources/Library/Asset.swift
+Sources/Library/Library.swift
+Sources/Library/ColumnValues.swift
+Sources/Library/ColumnValues+Analysis.swift
+Sources/Library/Grouping.swift
+Sources/Library/GroupBucketer.swift
+Sources/Library/BuiltinGroupings.swift
+Sources/Planner/TrackMeta.swift
+Sources/Planner/Genre.swift
+Sources/Planner/Transitions.swift
+Sources/Analysis/AnalysisResult.swift
+Sources/Storage/Database.swift
+Sources/Storage/Store.swift

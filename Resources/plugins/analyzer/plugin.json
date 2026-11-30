@@ -1,0 +1,27 @@
+{
+  "id": "analyzer",
+  "name": "analyzeR",
+  "display_name": "analyzeR",
+  "icon": "waveform.badge.magnifyingglass",
+  "version": "2.0.0",
+  "protocol": 1,
+  "description": "Measures tempo, key, loudness, vocals, mood, style and DCLAP sound embeddings offline, and writes portable tags back to audio files.",
+  "capabilities": ["analyse.batch", "embed.text"],
+  "run": ["venv/bin/python3", "src/plugin.py", "serve"],
+  "python": "3.12",
+  "platform": {"os": "macos", "arch": "arm64", "min_os": "26.0"},
+  "license": {
+    "name": "MIT (plugin, Beat This!, S-KEY) + CC BY-NC-SA 4.0 (Essentia) + AGPL-3.0 (DCLAP)",
+    "file": "LICENSES.md",
+    "commercial_use": false,
+    "summary": "Plugin code, Beat This! and S-KEY weights are MIT. Essentia weights are non-commercial (CC BY-NC-SA 4.0); DCLAP weights are AGPL-3.0."
+  },
+  "models": [
+    {"repo": "essentia.upf.edu/models", "revision": "discogs-effnet-1", "bytes": 36259462},
+    {"repo": "musetric/skey-onnx", "revision": "9d90d2a9ff6679df1d64000f4fa750643f247643", "bytes": 339194},
+    {"repo": "CPJKU/beat_this", "revision": "final0", "bytes": 81058141},
+    {"repo": "NeptuneHub/AudioMuse-AI-DCLAP", "revision": "v1", "bytes": 523857409},
+    {"repo": "FacebookAI/roberta-base", "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b", "bytes": 1355863}
+  ],
+  "memory_estimate_bytes": 4000000000
+}

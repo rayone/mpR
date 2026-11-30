@@ -1,0 +1,3 @@
+Sources/Core/*.swift
+Sources/Analysis/AnalysisWorker.swift
+Sources/Library/Asset.swift

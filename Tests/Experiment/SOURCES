@@ -1,0 +1,8 @@
+Sources/Core/*.swift
+Sources/Planner/CueWindow.swift
+Sources/Planner/Planner.swift
+Sources/Planner/Transitions.swift
+Sources/Planner/TargetCurve.swift
+Sources/Planner/Baselines.swift
+Sources/Planner/Genre.swift
+Sources/Planner/Variants.swift

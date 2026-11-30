@@ -1,0 +1,10 @@
+Sources/Core/*.swift
+Sources/Library/Asset.swift
+Sources/Planner/BriefParser.swift
+Sources/Planner/TargetCurve.swift
+Sources/Planner/Genre.swift
+Sources/Planner/SetSpec.swift
+Sources/Planner/MetricFilterParser.swift
+Sources/Planner/TagVocabulary.swift
+Sources/Planner/InterpreterWorker.swift
+Sources/Planner/PromptComposer.swift

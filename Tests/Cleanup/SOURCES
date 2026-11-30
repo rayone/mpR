@@ -1,0 +1,7 @@
+Sources/Core/Contracts.swift
+Sources/Core/MetricFilter.swift
+Sources/Core/Measures.swift
+Sources/Core/AudioFingerprint.swift
+Sources/Library/Asset.swift
+Sources/Library/Cleanup.swift
+Sources/Planner/Variants.swift

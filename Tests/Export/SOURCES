@@ -1,0 +1,7 @@
+Sources/Core/*.swift
+Sources/Planner/CueWindow.swift
+Sources/Library/Asset.swift
+Sources/Library/Indexer.swift
+Sources/Playback/*.swift
+Sources/Export/*.swift
+Sources/Playback/TapForwarder.swift

@@ -1,0 +1,21 @@
+{
+  "id": "pedalboard",
+  "name": "Pedalboard",
+  "display_name": "Pedalboard",
+  "icon": "slider.horizontal.3",
+  "version": "1.0.0",
+  "protocol": 1,
+  "description": "Hosts VST3 and Audio Unit effects and studio DSP chains using Spotify Pedalboard (v0.9.26), offline and standalone.",
+  "capabilities": ["effects.list", "effects.inspect", "effects.process"],
+  "run": ["venv/bin/python3", "src/plugin.py", "serve"],
+  "python": "3.12",
+  "platform": {"os": "macos", "arch": "arm64", "min_os": "26.0"},
+  "license": {
+    "name": "GPL-3.0-only (Spotify Pedalboard v0.9.26) + MIT (plugin)",
+    "file": "LICENSES.md",
+    "commercial_use": true,
+    "summary": "Spotify Pedalboard v0.9.26 is GPL-3.0-only (runs out-of-process via JSON-RPC 2.0). Plugin wrapper is MIT."
+  },
+  "models": [],
+  "memory_estimate_bytes": 300000000
+}

@@ -1,0 +1,16 @@
+Sources/Core/*.swift
+Sources/Plugins/*.swift
+Sources/Library/*.swift
+Sources/Analysis/*.swift
+Sources/Storage/*.swift
+Sources/Planner/*.swift
+Sources/Playback/*.swift
+Sources/Export/*.swift
+Sources/Visual/SpectrumAnalyzer.swift
+Sources/Output/*.swift
+Sources/App/SessionModel.swift
+Sources/App/SetCurator.swift
+Sources/App/SessionPersistence.swift
+Sources/App/EffectHost.swift
+Sources/App/AudioUnitEditor.swift
+Sources/App/QueueLayout.swift

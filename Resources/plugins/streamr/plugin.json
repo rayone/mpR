@@ -1,0 +1,21 @@
+{
+  "id": "streamr",
+  "name": "streamR",
+  "display_name": "streamR",
+  "icon": "airplayaudio",
+  "version": "1.2.7",
+  "protocol": 1,
+  "description": "Discovers AirPlay, DLNA/UPnP, HEOS and Google Cast receivers on your network and streams live audio.",
+  "capabilities": ["stream.control"],
+  "run": ["venv/bin/python3", "src/plugin.py", "serve"],
+  "python": "3.14",
+  "platform": {"os": "macos", "arch": "arm64", "min_os": "26.0"},
+  "license": {
+    "name": "MIT (plugin, pyatv, pychromecast) + Apache-2.0 (async-upnp-client) + LGPL-2.1 (zeroconf)",
+    "file": "LICENSES.md",
+    "commercial_use": true,
+    "summary": "Network streaming libraries run out-of-process over JSON-RPC 2.0 and start only when you open Cast."
+  },
+  "models": [],
+  "memory_estimate_bytes": 150000000
+}

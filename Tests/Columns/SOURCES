@@ -1,0 +1,14 @@
+Sources/Core/Contracts.swift
+Sources/Core/MetricFilter.swift
+Sources/Core/Measures.swift
+Sources/Core/AppNames.swift
+Sources/Library/Asset.swift
+Sources/Library/ColumnValues.swift
+Sources/Library/ColumnValues+Analysis.swift
+Sources/Library/ColumnFilter.swift
+Sources/Library/LibraryQuery.swift
+Sources/Planner/TrackMeta.swift
+Sources/Planner/Genre.swift
+Sources/Library/CoverChoice.swift
+Sources/Library/KeyFilter.swift
+Sources/Library/DateFilter.swift

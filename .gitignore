@@ -1,0 +1,27 @@
+# build & packaging outputs
+/mpR.app/
+.build-number
+/.build/
+/.build-staging/
+/.swiftpm/
+/dist/
+
+# Python & macOS junk
+__pycache__/
+*.pyc
+.DS_Store
+
+# local R&D, legacy runtime, reference clones & internal agent tooling
+/worker/
+/experiments/
+/reference/
+/.agent/
+/.ast-grep/
+/.interpreter-src/
+/lefthook.yml
+/AGENTS.md
+/docs/DEVELOPMENT-LOG.md
+/App Icon.png
+/Resources/AppIcon-1024.png
+/Resources/AppIcon.iconset/
+/Tokyonight_night_theme.json

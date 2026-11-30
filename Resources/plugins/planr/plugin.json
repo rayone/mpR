@@ -1,0 +1,22 @@
+{
+  "id": "planr",
+  "name": "planR",
+  "icon": "sparkles",
+  "version": "1.0.4",
+  "protocol": 1,
+  "description": "Sets up planR, the offline local AI DJ on Apple MLX that turns plain-language set requests into structured cues and curates matching tracks.",
+  "capabilities": ["dj.interpret", "dj.curate"],
+  "run": ["venv/bin/python3", "src/plugin.py", "serve"],
+  "python": "3.14",
+  "platform": {"os": "macos", "arch": "arm64", "min_os": "26.0"},
+  "license": {
+    "name": "Apache-2.0 (Spark-X2.6-1.7B & Spark-MLX-LLM) + MIT (plugin)",
+    "file": "LICENSES.md",
+    "commercial_use": true,
+    "summary": "Plugin code is MIT. Spark-X2.6-1.7B-INT4 weights and Spark-MLX-LLM are Apache-2.0."
+  },
+  "models": [
+    {"repo": "XHToken/Spark-X2.6-1.7B-INT4", "revision": "895c76f813d5fb24f6517b281a9f357482b6717e", "bytes": 1846292588}
+  ],
+  "memory_estimate_bytes": 2200000000
+}
