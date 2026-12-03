@@ -1,6 +1,9 @@
 # mpR
 
-An offline-capable, open-source automatic DJ and local music player for macOS (Apple silicon, macOS 26+). The main app is a lean, pure-Swift Library + Player + Metal Visualizer Suite + Native ID3 Tagger with **zero bundled Python runtimes or ML models**. Optional features ship as standalone JSON-RPC 2.0 plugins that install on first use after explicit confirmation and work both inside mpR and standalone from the command line.
+An offline-capable, open-source automatic DJ and local music player for macOS (Apple silicon, macOS 26+). The main app is a lean, pure-Swift Library + Player + Metal Visualizer Suite + Native ID3 Tagger with **zero bundled Python runtimes or ML models**. Optional features ship as standalone JSON-RPC 2.0 plugins that install on first use after explicit confirmation and work both inside mpR and standalone from the command line. 
+
+<img width="1512" height="949" alt="image" src="https://github.com/user-attachments/assets/247386c1-5345-4892-b976-7d7c81f951ff" />
+
 
 Once optional plugins are installed, everything runs offline on the Mac: audio analysis (`analyzeR`), the local AI DJ interpreter (`planR`), network casting (`streamR`), VST3/AU hosting (`Pedalboard`), and quality scoring (`SongBench`).
 
